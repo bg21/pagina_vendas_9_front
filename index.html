@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criando Ebooks em Tempo Recorde - Domine a Arte da Escrita Digital</title>
+    <meta name="description" content="Aprenda a criar ebooks profissionais em tempo recorde. Técnicas avançadas de escrita, design e lançamento para autores digitais.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Banner -->
+    <header class="header-banner">
+        <div class="banner-content">
+            <div class="banner-left">
+                <span class="banner-text">ÚLTIMAS VAGAS</span>
+                <span class="banner-subtext">com desconto - 77% off</span>
+            </div>
+            <div class="banner-center">
+                <span class="banner-text">PROMOÇÃO ENCERRA EM:</span>
+                <div class="countdown" id="countdown">
+                    <span id="hours">08</span>h <span id="minutes">52</span>min <span id="seconds">00</span>seg
+                </div>
+            </div>
+            <div class="banner-right">
+                <button class="cta-button primary">GARANTIR VAGA</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Badge de urgência -->
+                <div class="hero-badge">
+                    <i class="fas fa-fire"></i>
+                    <span>OFERTA POR TEMPO LIMITADO</span>
+                </div>
+
+                <!-- Logo e título principal -->
+                <div class="hero-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h1 class="logo-text">Criando Ebooks em Tempo Recorde</h1>
+                </div>
+                
+                <!-- Título principal com destaque -->
+                <h2 class="hero-title">
+                    Transforme sua paixão por escrita em uma<br>
+                    <span class="highlight">fonte de renda lucrativa</span> e conquiste<br>
+                    sua <span class="highlight">independência financeira</span>
+                </h2>
+
+                <!-- Subtítulo com benefícios principais -->
+                <p class="hero-subtitle-main">
+                    Aprenda técnicas comprovadas para criar ebooks profissionais em tempo recorde, 
+                    desde a ideia até o lançamento, e comece a vender hoje mesmo!
+                </p>
+
+                <!-- Estatísticas de destaque -->
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">páginas</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">capítulos</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">5.000+</span>
+                        <span class="stat-label">leitores</span>
+                    </div>
+                </div>
+
+                <!-- Call to Action principal -->
+                <div class="hero-cta">
+                    <button class="cta-button primary large">
+                        <i class="fas fa-rocket"></i>
+                        QUERO SER AUTOR DIGITAL AGORA
+                    </button>
+                    <p class="hero-guarantee">
+                        <i class="fas fa-shield-alt"></i>
+                        Garantia de 7 dias ou seu dinheiro de volta
+                    </p>
+                </div>
+
+                <!-- Elementos de prova social -->
+                <div class="hero-proof">
+                    <div class="proof-avatars">
+                        <div class="proof-avatar" data-name="Maria S.">MS</div>
+                        <div class="proof-avatar" data-name="João P.">JP</div>
+                        <div class="proof-avatar" data-name="Ana L.">AL</div>
+                        <div class="proof-avatar" data-name="Pedro R.">PR</div>
+                    </div>
+                    <p class="proof-text">
+                        <strong>Junte-se a mais de 5.000 autores</strong> que já transformaram 
+                        suas vidas com nossa metodologia comprovada
+                    </p>
+                </div>
+
+                <!-- Elementos visuais de fundo -->
+                <div class="hero-bg-elements">
+                    <div class="floating-element element-1">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="floating-element element-2">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="floating-element element-3">
+                        <i class="fas fa-pen"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>5.000+</h3>
+                        <p>Autores formados</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>15h 30min</h3>
+                        <p>de conteúdo</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>47+</h3>
+                        <p>aulas gravadas</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>12+</h3>
+                        <p>projetos práticos</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-join">
+                <div class="join-text">
+                    <p>Junte-se a mais de 5.000 autores e conquiste vendas de até R$ 15k por mês</p>
+                </div>
+                <div class="join-avatars">
+                    <div class="avatar" data-name="Maria">M</div>
+                    <div class="avatar" data-name="João">J</div>
+                    <div class="avatar" data-name="Ana">A</div>
+                    <div class="avatar" data-name="Pedro">P</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <span>150+ páginas de conteúdo prático e aplicável</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <span>12 capítulos organizados de forma didática</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <span>Exemplos práticos e casos reais de sucesso</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <span>Download imediato em PDF, EPUB e MOBI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section class="journey">
+        <div class="container">
+            <div class="journey-header">
+                <button class="journey-tab">
+                    <i class="fas fa-route"></i>
+                    SUA JORNADA
+                </button>
+                <h2>No ebook "Criando Ebooks em Tempo Recorde", você tem acesso<br>a conteúdo completo e estratégias comprovadas.</h2>
+                <p>Nosso ebook foi criado para levar você do zero ao avançado de forma simples e objetiva. Confira o Sumário:</p>
+                <button class="curriculum-btn">Baixar Sumário Completo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section class="curriculum">
+        <div class="container">
+            <div class="curriculum-tabs">
+                <div class="tab active" data-tab="fundamentos">FUNDAMENTOS</div>
+                <div class="tab" data-tab="intermediario">INTERMEDIÁRIO</div>
+                <div class="tab" data-tab="avancado">AVANÇADO</div>
+                <div class="tab" data-tab="complementar">COMPLEMENTAR</div>
+            </div>
+
+            <div class="curriculum-content">
+                <!-- Fundamentos -->
+                <div class="tab-content active" id="fundamentos">
+                    <div class="curriculum-card">
+                        <div class="card-header">
+                            <div class="card-icon orange">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3>Fundamentos da Escrita Digital</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="course-item">
+                                <h4>Escolhendo o tema e estrutura ideal para o seu ebook</h4>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-folder"></i> 3 subcapítulos</span>
+                                    <span><i class="fas fa-book"></i> 25 páginas</span>
+                                </div>
+                                <ul class="subtopics">
+                                    <li>Como selecionar um tema relevante e atraente</li>
+                                    <li>Estratégias para definir a estrutura do ebook</li>
+                                    <li>Maximizando a produtividade durante a escrita</li>
+                                </ul>
+                            </div>
+                            <div class="course-item">
+                                <h4>Técnicas de escrita rápida e eficiente</h4>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-folder"></i> 4 subcapítulos</span>
+                                    <span><i class="fas fa-book"></i> 30 páginas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intermediário -->
+                <div class="tab-content" id="intermediario">
+                    <div class="curriculum-card">
+                        <div class="card-header">
+                            <div class="card-icon purple">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h3>Design e Formatação Profissional</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="course-item">
+                                <h4>Ferramentas e recursos para agilizar o processo</h4>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-folder"></i> 3 subcapítulos</span>
+                                    <span><i class="fas fa-book"></i> 28 páginas</span>
+                                </div>
+                            </div>
+                            <div class="course-item">
+                                <h4>Design e formatação eficientes do ebook</h4>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-folder"></i> 2 subcapítulos</span>
+                                    <span><i class="fas fa-book"></i> 22 páginas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avançado -->
+                <div class="tab-content" id="avancado">
+                    <div class="curriculum-card">
+                        <div class="card-header">
+                            <div class="card-icon blue">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h3>Lançamento e Marketing</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="course-item">
+                                <h4>Revisão e lançamento do ebook em tempo recorde</h4>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-folder"></i> 2 subcapítulos</span>
+                                    <span><i class="fas fa-book"></i> 20 páginas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Complementar -->
+                <div class="tab-content" id="complementar">
+                    <div class="curriculum-card">
+                        <div class="card-header">
+                            <div class="card-icon green">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <h3>Ferramentas e Recursos</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="course-item">
+                                <h4>Softwares e recursos para criação de ebooks</h4>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-folder"></i> 2 subcapítulos</span>
+                                    <span><i class="fas fa-book"></i> 18 páginas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method Section -->
+    <section class="method">
+        <div class="container">
+            <h2>Como te levamos do Zero ao <span class="highlight">Autor Digital</span> através da leitura</h2>
+            <p>Aqui você aprende na prática: do planejamento ao lançamento, com estratégias reais, técnicas modernas e preparação para o mercado editorial digital</p>
+            
+            <div class="method-grid">
+                <div class="method-card">
+                    <div class="method-number">1</div>
+                    <h3>Preparação</h3>
+                    <p>Você aprende a configurar seu ambiente de escrita, entende os fundamentos de storytelling, estrutura e planejamento para garantir uma base sólida no mundo dos ebooks</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-number">2</div>
+                    <h3>Primeiros Projetos</h3>
+                    <p>Construímos juntos ebooks reais desde o início, usando técnicas de escrita rápida, ferramentas de design e estratégias de formatação, para você praticar o que aprende</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-number">3</div>
+                    <h3>Desafios do Mercado</h3>
+                    <p>Aqui você cria projetos avançados, enfrenta desafios como marketing digital, SEO para ebooks, deploy e boas práticas do mercado editorial</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-number">4</div>
+                    <h3>Portfólio e Oportunidades</h3>
+                    <p>Com ebooks prontos e um portfólio organizado, você estará preparado para vender seus trabalhos, apresentar seu expertise e começar sua carreira como autor digital</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-header">
+                <button class="testimonials-tab">
+                    <i class="fas fa-star"></i>
+                    DEPOIMENTOS
+                </button>
+                <h2>Veja o impacto do ebook<br><span class="highlight">em nossos leitores!</span></h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-video">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h4>Carlos Silva</h4>
+                    <p>"Graças aos conhecimentos adquiridos, consegui publicar meu primeiro ebook e vender mais de 500 cópias no primeiro mês!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-video">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h4>Ana Costa</h4>
+                    <p>"O que mais me chamou atenção no curso foi a didática e o carisma. Aprendi técnicas que nunca imaginei existirem!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-video">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h4>Roberto Lima</h4>
+                    <p>"No curso, são aplicados exemplos usados no dia a dia de um autor digital. Consegui criar 3 ebooks em apenas 2 meses!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="community">
+        <div class="container">
+            <div class="community-content">
+                <div class="community-left">
+                    <button class="community-tab">
+                        <i class="fas fa-users"></i>
+                        COMUNIDADE
+                    </button>
+                    <h2>5.000+ Autores e Editores para você se conectar</h2>
+                    <p>Aqui você tem uma comunidade Exclusiva para leitores</p>
+                    <p>Tire dúvidas, compartilhe experiências e receba suporte para acelerar seu crescimento na área!</p>
+                    <p>Tudo isso sem custo adicional e sem pegadinha!</p>
+                    <p class="warning">Mas atenção: essa oferta é por tempo limitado!</p>
+                    <button class="cta-button secondary">Quero fazer parte</button>
+                </div>
+                <div class="community-right">
+                    <div class="community-mockup">
+                        <div class="mockup-header">
+                            <i class="fas fa-comments"></i>
+                            <span>Comunidade Autores Digitais</span>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="mockup-sidebar">
+                                <div class="channel-group">
+                                    <h5>COMUNIDADE CHAT</h5>
+                                    <div class="channel">#geral</div>
+                                    <div class="channel">#duvidas</div>
+                                    <div class="channel">#offtopic</div>
+                                </div>
+                                <div class="channel-group">
+                                    <h5>DIVULGAÇÕES</h5>
+                                    <div class="channel active">#novos-ebooks</div>
+                                    <div class="channel">#dicas-escrita</div>
+                                    <div class="channel">#ferramentas</div>
+                                </div>
+                            </div>
+                            <div class="mockup-chat">
+                                <div class="chat-message">
+                                    <strong>Maria:</strong> Acabei de lançar meu ebook sobre produtividade! 🎉
+                                </div>
+                                <div class="chat-message">
+                                    <strong>João:</strong> Parabéns! Qual ferramenta você usou para a formatação?
+                                </div>
+                                <div class="chat-message">
+                                    <strong>Ana:</strong> Alguém tem dicas para marketing de ebooks?
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentor Section -->
+    <section class="mentor">
+        <div class="container">
+            <div class="mentor-content">
+                <div class="mentor-left">
+                    <button class="mentor-tab">
+                        <i class="fas fa-user-graduate"></i>
+                        EXPERIÊNCIA
+                    </button>
+                    <h2>Quem será o seu <span class="highlight">mentor</span></h2>
+                    <p>Sou Alexandre, autor digital e criador da Academia de Autores. Minha paixão por escrita e tecnologia me motivou a compartilhar o que aprendi ao longo da minha carreira para ajudar outras pessoas a entrarem no mercado editorial digital.</p>
+                    <p>Meu objetivo é tornar o aprendizado de escrita digital mais acessível e direto, capacitando pessoas a se tornarem autores profissionais prontos para o mercado através da leitura. Acredito que, com dedicação, qualquer um pode alcançar o sucesso na área editorial!</p>
+                </div>
+                <div class="mentor-right">
+                    <div class="mentor-image">
+                        <div class="mentor-photo">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="tech-logos">
+                            <div class="tech-logo html">HTML</div>
+                            <div class="tech-logo css">CSS</div>
+                            <div class="tech-logo js">JS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section class="offer">
+        <div class="container">
+            <div class="offer-content">
+                <div class="offer-left">
+                    <button class="offer-tab">
+                        <i class="fas fa-fire"></i>
+                        IMPERDÍVEL
+                    </button>
+                    <h2>Essa é a sua chance de economizar!</h2>
+                    <p>Economize comprando um ebook completo com diversos capítulos! Oferta de lançamento válida até acabarem as vagas.</p>
+                </div>
+                <div class="offer-right">
+                    <div class="offer-ticket">
+                        <div class="ticket-content">
+                            <div class="ticket-logo">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <h3>Criando Ebooks em Tempo Recorde</h3>
+                            <div class="ticket-discount">
+                                <span>DESCONTO ESPECIAL</span>
+                                <h2>77% OFF</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <span class="popular-badge">MAIS POPULAR</span>
+                    <h2>PLANO VITALÍCIO</h2>
+                    <p>12 capítulos por um investimento único!</p>
+                    <p>+ 4 capítulos bônus</p>
+                    <p>+ Comunidade de Leitores</p>
+                </div>
+                
+                <div class="pricing-features">
+                    <div class="feature-item">
+                        <i class="fas fa-check"></i>
+                        <span>Acesso vitalício</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check"></i>
+                        <span>Garantia de 7 dias</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check"></i>
+                        <span>Suporte individualizado</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check"></i>
+                        <span>Certificado de Conclusão</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check"></i>
+                        <span>Atualizações constantes</span>
+                    </div>
+                </div>
+
+                <div class="pricing-amount">
+                    <p>De R$ 1.997,00 por apenas:</p>
+                    <h1>12x R$42,84</h1>
+                    <p>Ou R$ 447,00 à vista!</p>
+                </div>
+
+                <button class="cta-button primary large">GARANTIR OFERTA</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="faq-header">
+                <button class="faq-tab">
+                    <i class="fas fa-question-circle"></i>
+                    F.A.Q
+                </button>
+                <h2><span class="highlight">Perguntas</span> e respostas</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <span>O ebook é adequado para iniciantes?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, este ebook é voltado para pessoas que estão iniciando os estudos na área de escrita digital. Começamos do zero e te levamos até o nível avançado.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>O material do ebook está atualizado?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, todo o conteúdo do nosso ebook está alinhado com as melhores práticas atuais do mercado editorial digital.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Qual é a diferença entre os planos?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A diferença está nos conteúdos bônus por assinatura, pois alguns planos podem incluir bônus, enquanto outros não.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Essa assinatura oferece suporte?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, todas as assinaturas contam com um suporte dedicado para esclarecer qualquer dúvida do leitor.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Posso parcelar a assinatura?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, é possível em até 12x no cartão de crédito.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Há alguma política de reembolso?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Dentro de 7 dias após a compra do ebook, será possível solicitar o reembolso.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quais são as opções de pagamento disponíveis?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Atualmente, aceitamos Pix e cartão de crédito de todas as bandeiras brasileiras.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Após a compra receberei o ebook?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, após a compra, o ebook ficará disponível para download imediato em múltiplos formatos (PDF, EPUB, MOBI).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-support">
+                <p>Não encontrou a resposta pra sua dúvida?</p>
+                <p>Envie uma mensagem no whatsapp do nosso suporte, você vai falar com o autor, nada de bots e nem de spam.</p>
+                <button class="cta-button secondary">CONVERSAR COM A EQUIPE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Academia de Autores</h3>
+                    <p>Transformando sonhos em realidade através da escrita digital</p>
+                </div>
+                <div class="footer-links">
+                    <p>Este site não é afiliado ao Facebook ou a qualquer entidade do Facebook.</p>
+                    <p>Depois que você sair do Facebook, a responsabilidade não é deles e sim do nosso site. A compra desse material não garante nenhum tipo de resultado.</p>
+                    <p>Fazemos todos os esforços para indicar claramente e mostrar todas as provas do produto e usamos resultados reais de alunos.</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>Academia de Autores. Copyright © É vedada qualquer reprodução, total ou parcial, nos termos da Lei nº 9.610/98 . Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
